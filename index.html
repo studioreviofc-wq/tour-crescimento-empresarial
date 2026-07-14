@@ -146,7 +146,7 @@ a.elementor-button .elementor-button-text,a.elementor-button .elementor-button-c
 (function(){
   /* >>> Ajuste a data/hora do fim do Lote 0. Ex.: "2026-07-20T23:59:59".
         Deixe vazio ("") para usar 3 dias a partir de agora. <<< */
-  var DATA_FIM = "";
+  var DATA_FIM = "2026-07-17T00:00:00";
   var deadline = new Date(DATA_FIM);
   if (isNaN(deadline.getTime()) || deadline.getTime() <= Date.now()) {
     deadline = new Date(Date.now() + 3*24*60*60*1000);
