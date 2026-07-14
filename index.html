@@ -3122,19 +3122,24 @@ font-size: 12px !important;
 
 <!-- ###### AJUSTES DE ESPAÇAMENTO ###### -->
 <style id="lp-ajustes-espacamento">
-/* (1) Hero 00 no mobile: mostra a imagem INTEIRA (sem cortar) e cria espaco antes do hero 01 */
+/* Hero 00 no mobile: imagem INTEIRA (sem cortar) — altura = altura da imagem */
 @media (max-width:768px){
   .tour-hero-section{
     background-size: contain !important;
     background-repeat: no-repeat !important;
     background-position: center top !important;
     background-color: #040907 !important;
-    min-height: 965px !important;
+    aspect-ratio: 389 / 911 !important;
+    min-height: 0 !important;
   }
+  /* Espacamentos de 70px entre as secoes (mobile) */
+  .h01-hero-section{ margin-top: 70px !important; padding-bottom: 0 !important; }  /* 00 -> 01 */
+  .tour-oque-section{ margin-top: 70px !important; }                               /* 01 -> 02 */
+  .tour-custom-section{ margin-top: 70px !important; }                             /* 02 -> 03 */
 }
-/* (3) Mais respiro entre o hero 01 e a secao "O que e" */
-.h01-hero-section{ padding-bottom: 100px !important; }
-@media (max-width:768px){ .h01-hero-section{ padding-bottom: 60px !important; } }
+/* Desktop: respiro entre hero 01 e a secao "O que e" (mantido) */
+@media (min-width:769px){ .h01-hero-section{ padding-bottom: 100px !important; } }
 </style>
+
 </body>
 </html>
