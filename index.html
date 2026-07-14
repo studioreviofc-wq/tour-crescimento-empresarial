@@ -1063,7 +1063,7 @@ width: 100% !important; height: 100% !important; object-fit: cover !important; d
 
 <!-- Imagem de Fundo (Topo) -->
 <div class="tour-loc-img-wrap-el">
-<img decoding="async" src="localdoevento.webp" alt="Local do Evento - SALVADOR" onerror="this.closest('.tour-loc-img-wrap-el').style.display='none'">
+<img decoding="async" src="localdoevento.webp" alt="Local do Evento - SALVADOR">
 </div>
 
 <!-- Informações Internas -->
@@ -3120,5 +3120,21 @@ font-size: 12px !important;
 }
 </style>
 
+<!-- ###### AJUSTES DE ESPAÇAMENTO ###### -->
+<style id="lp-ajustes-espacamento">
+/* (1) Hero 00 no mobile: mostra a imagem INTEIRA (sem cortar) e cria espaco antes do hero 01 */
+@media (max-width:768px){
+  .tour-hero-section{
+    background-size: contain !important;
+    background-repeat: no-repeat !important;
+    background-position: center top !important;
+    background-color: #040907 !important;
+    min-height: 900px !important;
+  }
+}
+/* (3) Mais respiro entre o hero 01 e a secao "O que e" */
+.h01-hero-section{ padding-bottom: 100px !important; }
+@media (max-width:768px){ .h01-hero-section{ padding-bottom: 60px !important; } }
+</style>
 </body>
 </html>
