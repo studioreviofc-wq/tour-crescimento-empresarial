@@ -2135,13 +2135,10 @@ justify-items: center !important;
 
 <script>
 (function(){
-  /* >>> Use a MESMA data/hora do contador da barra do hero. Ex.: "2026-07-20T23:59:59".
-        Vazio ("") = 3 dias a partir de agora. <<< */
-  var DATA_FIM = "";
+  /* Data/hora FIXA do fim do Lote 0 (Brasilia, UTC-3). Nao reinicia ao recarregar;
+     quando chega a zero, permanece 00d 00h 00m 00s. */
+  var DATA_FIM = "2026-07-17T23:59:59-03:00";
   var deadline = new Date(DATA_FIM);
-  if (isNaN(deadline.getTime()) || deadline.getTime() <= Date.now()) {
-    deadline = new Date(Date.now() + 3*24*60*60*1000);
-  }
   var box = document.getElementById('vendaCountdown');
   if(!box) return;
   var elD=box.querySelector('[data-d]'), elH=box.querySelector('[data-h]'),
